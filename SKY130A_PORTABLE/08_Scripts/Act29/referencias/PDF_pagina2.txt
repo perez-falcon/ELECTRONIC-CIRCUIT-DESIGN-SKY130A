@@ -1,0 +1,26 @@
+ 
+IV. Circuitos analógicos CMOS 
+No. Proyecto Alcance / objetivo 
+27 
+Inversor como amplificador 
+Caracterización en región de operación analógica. 
+28 
+Amplificador CMOS de 
+fuente común 
+Ganancia de voltaje. 
+29 
+Seguidor de fuente 
+Adaptación de impedancias. 
+30 
+Espejo de corriente Polarización. 
+31 
+Fuente de corriente CMOS 
+Generación y control de corrientes. 
+32 
+Amplificador operacional 
+CMOS 
+Diseño de dos etapas. 
+33 
+Oscilador en anillo 
+Oscilación y retardos de propagación. 
+ 
