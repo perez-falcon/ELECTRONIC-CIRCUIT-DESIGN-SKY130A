@@ -1,0 +1,69 @@
+Página 1
+Diseño de circuitos integrados con SkyWater 130 nm
+Tecnología SKY130A 
+1. Flujo general de diseño 
+1.
+1. Captura del esquemático:  Xschem: representación del circuito y definición de puertos.  2.
+2. Simulación eléctrica:  ngspice: análisis DC, transitorio y, cuando corresponda, AC.  3.
+3. Diseño físico (layout):  Magic VLSI con el PDK SKY130A.  4.
+4. Verificación DRC:  Comprobación de reglas de diseño.  5.
+5. Extracción:  Extracción de elementos/parásitos para obtener el netlist del layout.  6.
+6. Simulación post-layout:  Evaluación del circuito considerando los parásitos extraídos.  7.
+7. Verificación LVS:  Comparación de conectividad entre esquemático y layout mediante Netgen.  8.
+8. Inspección física:  KLayout para visualizar e inspeccionar el layout y los archivos GDSII.  2. Circuitos  
+I. Compuertas lógicas CMOS 
+No. Proyecto Alcance / objetivo 
+Diseño PMOS/NMOS, curva de transferencia (VTC), niveles lógicos, layout 
+1 
+Inversor CMOS (NOT)  y verificación DRC/LVS. 
+Compuerta NAND de 2 
+Cuatro transistores MOS, tabla de verdad, simulación transitoria, layout,  2 
+entradas 
+DRC, extracción y LVS. Proyecto iniciado.  Compuerta NOR de 2 
+3 
+Estructura CMOS complementaria, simulación, tabla de verdad y layout.  entradas 
+Compuerta AND de 2 
+Implementación NAND más inversor; comparación con otras  4 
+entradas 
+implementaciones.  Compuerta OR de 2 
+5 
+Implementación NOR más inversor; simulación y layout.  entradas 
+Compuerta XOR de 2 
+Diseño CMOS a nivel transistor, comparación de topologías, área y  6 
+entradas 
+retardo.  Compuerta XNOR de 2 
+7 
+Diseño CMOS complementario, simulación y layout.  entradas 
+II. Circuitos combinacionales 
+No. Proyecto Alcance / objetivo 
+8 
+NAND de 4 entradas  Dimensionamiento de transistores.  9 
+NOR de 4 entradas Dimensionamiento de transistores.  10 
+Multiplexor 4:1  Arquitectura jerárquica.  11 
+Decodificador 3 a 8 Integración de compuertas.  12 
+Medio sumador  Half Adder.  13 
+Sumador completo Full Adder.  14 
+Sumador de 4 bits  Arquitectura Ripple Carry Adder.  15 
+Comparador de 2 bits Comparación binaria.  16 
+Comparador de 4 bits  Comparación jerárquica.  III. Circuitos secuenciales 
+No. Proyecto Alcance / objetivo 
+17 
+Latch SR CMOS  Memoria básica, estados y condiciones de operación.  18 
+Flip-Flop tipo D Arquitectura Master-Slave y disparo por flanco.  19 
+Flip-Flop JK  Estados, excitación y operación secuencial.  20 
+Contador binario de 4 bits Contador síncrono implementado con flip-flops.  
+Página 2
+IV. Circuitos analógicos CMOS 
+No. Proyecto Alcance / objetivo 
+27 
+�n�e��o� co�o a��l���ca�o�  �a�ac�e���ac��n en �eg��n �e o�e�ac��n anal�g�ca�  A��l���ca�o� ���S �e 
+28 
+�ananc�a �e �ol�a�e�  ��en�e co��n 
+29 
+Seg���o� �e ��en�e  A�a��ac��n �e ���e�anc�a��  30 
+���e�o �e co���en�e �ola���ac��n�  31 
+��en�e �e co���en�e ���S  �ene�ac��n � con��ol �e co���en�e��  A��l���ca�o� o�e�ac�onal 
+32 
+���e�o �e �o� e�a�a��  ���S 
+33 
+��c�la�o� en an�llo  ��c�lac��n � �e�a��o� �e ��o�agac��n�  
